@@ -1,0 +1,125 @@
+
+:root {
+  --navbar-bg: #fff;
+  --navbar-text: #111;
+  --navbar-muted: #555;
+  --navbar-border: #ccc;
+  --navbar-primary: #febd69; 
+  --navbar-primary-hover: #f3a847;
+  --dropdown-bg: #fff;
+  --dropdown-hover: #eee;
+}
+
+
+body.dark {
+  --navbar-bg: #1e1e1e;
+  --navbar-text: #f1f1f1;
+  --navbar-muted: #ccc;
+  --navbar-border: #555;
+  --navbar-primary: #febd69;
+  --navbar-primary-hover: #f3a847;
+  --dropdown-bg: #2a2a2a;
+  --dropdown-hover: #444;
+}
+
+
+.navbar {
+  background-color: var(--navbar-bg) !important;
+  color: var(--navbar-text) !important;
+  padding: 0.5rem 1rem;
+}
+
+.navbar .navbar-brand img {
+  height: 40px;
+}
+
+.navbar .nav-link {
+  color: var(--navbar-text) !important;
+}
+
+.navbar .nav-link:hover {
+  color: var(--navbar-primary) !important;
+  text-decoration: none;
+}
+
+
+.navbar .input-group .form-control {
+  border-color: var(--navbar-border);
+  background-color: var(--navbar-bg);
+  color: var(--navbar-text);
+}
+
+.navbar .input-group .form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(254, 189, 105, 0.25);
+}
+
+
+.category-dropdown {
+  background-color: var(--dropdown-bg);
+  color: var(--navbar-text);
+  border: 1px solid var(--navbar-border);
+  border-radius: 4px;
+  z-index: 1050;
+}
+
+.category-dropdown .category-item:hover {
+  background-color: var(--dropdown-hover);
+  cursor: pointer;
+}
+
+
+.navbar .btn-warning {
+  background-color: var(--navbar-primary);
+  border-color: var(--navbar-primary);
+  color: #111;
+}
+
+.navbar .btn-warning:hover {
+  background-color: var(--navbar-primary-hover);
+  border-color: var(--navbar-primary-hover);
+  color: #111;
+}
+
+.navbar .btn-outline-secondary {
+  border-color: var(--navbar-border);
+  color: var(--navbar-text);
+}
+
+.navbar .btn-outline-secondary:hover {
+  background-color: var(--dropdown-hover);
+}
+
+
+.css-1okebmr-indicatorSeparator {
+  background-color: var(--navbar-border) !important;
+}
+
+.css-1pahdxg-control {
+  background-color: var(--dropdown-bg) !important;
+  border-color: var(--navbar-border) !important;
+  color: var(--navbar-text) !important;
+}
+
+.css-1uccc91-singleValue {
+  color: var(--navbar-text) !important;
+}
+
+.css-26l3qy-menu {
+  background-color: var(--dropdown-bg) !important;
+  color: var(--navbar-text) !important;
+}
+
+.css-yt9ioa-option {
+  background-color: var(--dropdown-bg) !important;
+  color: var(--navbar-text) !important;
+}
+
+.css-yt9ioa-option:hover {
+  background-color: var(--dropdown-hover) !important;
+}
+
+
+.navbar .badge {
+  color: #fff;
+  background-color: red;
+}

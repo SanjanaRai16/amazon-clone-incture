@@ -1,0 +1,180 @@
+:root {
+  --bg: #ffffff;
+  --text: #111;
+  --muted: #555;
+  --primary: #febd69;
+  --primary-hover: #f3a847;
+  --header: #131921;
+  --subheader: #232f3e;
+  --card: #fff;
+  --shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.dark {
+  --bg: #0f1111;
+  --text: #f1f1f1;
+  --muted: #cccccc;
+  --primary: #febd69;
+  --primary-hover: #f3a847;
+  --header: #0f1111;
+  --subheader: #1f2933;
+  --card: #161a1d;
+  --shadow: 0 8px 24px rgba(0,0,0,0.35);
+}
+
+html, body, #root {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+
+.shadow-soft { box-shadow: var(--shadow); }
+.text-muted { color: var(--muted) !important; }
+.btn-amz {
+  background: var(--primary); border: none;
+}
+.btn-amz:hover { background: var(--primary-hover); }
+
+
+.header {
+  position: sticky; top: 0; z-index: 1040;
+  background: var(--header); color: #fff;
+}
+.header .nav-top {
+  display: flex; align-items: center; gap: 1rem;
+  padding: .6rem 1rem;
+}
+.header .brand img { height: 30px; }
+.header .search-wrap {
+  flex: 1; display: flex; gap: 0;
+}
+.header .search-wrap select {
+  border: none; background: #e6e6e6; padding: .5rem .6rem; border-radius: 4px 0 0 4px; font-size: .9rem;
+}
+.header .search-wrap input {
+  flex: 1; border: none; padding: .5rem .6rem; font-size: .95rem;
+}
+.header .search-wrap button {
+  border: none; padding: .5rem .8rem; background: var(--primary); border-radius: 0 4px 4px 0;
+}
+.header .nav-links { display: flex; align-items: center; gap: 1rem; }
+.header .nav-sub {
+  background: var(--subheader); color: #fff; font-size: .9rem; padding: .4rem 1rem; overflow-x: auto; white-space: nowrap;
+}
+.header .nav-sub a { color: #fff; text-decoration: none; margin-right: 1rem; }
+.header .nav-sub a:hover { text-decoration: underline; }
+
+
+.card-amz {
+  background: var(--card); border: 1px solid rgba(0,0,0,.06);
+  border-radius: 8px; transition: transform .15s ease, box-shadow .2s ease;
+}
+.card-amz:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.card-amz .img-wrap {
+  height: 200px; display: flex; align-items: center; justify-content: center;
+  overflow: hidden; background: #fff;
+}
+.card-amz .img-wrap img { max-height: 100%; max-width: 100%; object-fit: contain; transition: transform .2s ease; }
+.card-amz:hover .img-wrap img { transform: scale(1.05); }
+
+
+.loader-dots { display: flex; gap: 6px; align-items: center; justify-content: center; height: 240px; }
+.loader-dots span {
+  width: 10px; height: 10px; border-radius: 50%; background: var(--primary);
+  display: inline-block; animation: bounce .6s infinite alternate;
+}
+.loader-dots span:nth-child(2){ animation-delay: .15s; }
+.loader-dots span:nth-child(3){ animation-delay: .3s; }
+@keyframes bounce { to { transform: translateY(-8px); opacity: .6; } }
+
+
+.grid-gap { row-gap: 1.25rem; }
+
+
+.form-control:focus { box-shadow: 0 0 0 .2rem rgba(254,189,105,.25); }
+
+
+.price { color: #b12704; font-weight: 700; }
+
+
+.badge-pill { border-radius: 999px; }
+
+body {
+  background-color: #f8f8f8;
+  color: #111;
+}
+
+.navbar-light {
+  background-color: #fff !important;
+  color: #111;
+}
+
+
+body.dark {
+  background-color: #121212;
+  color: #e4e4e4;
+}
+
+body.dark .navbar-light,
+body.dark .navbar {
+  background-color: #1e1e1e !important;
+  color: #e4e4e4 !important;
+}
+
+body.dark .card {
+  background-color: #1e1e1e;
+  color: #e4e4e4;
+}
+
+body.dark input,
+body.dark select,
+body.dark textarea {
+  background-color: #2a2a2a;
+  color: #e4e4e4;
+  border-color: #444;
+}
+
+body.dark button.btn-warning {
+  background-color: #ffa500;
+  color: #111;
+}
+
+body.dark a {
+  color: #e4e4e4;
+}
+body.light {
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+body.dark {
+  background-color: #121212;
+  color: #f8f9fa;
+}
+/* index.css or App.css */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --card-bg: #f8f9fa;
+}
+
+body.dark {
+  --bg-color: #121212;
+  --text-color: #f1f1f1;
+  --card-bg: #1f1f1f;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+.card, .shadow-sm {
+  background-color: var(--card-bg) !important;
+  color: var(--text-color) !important;
+}
+.card {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+}
