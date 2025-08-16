@@ -1,12 +1,38 @@
-# React + Vite
+🛒 Amazon Clone (Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a React-based Amazon-like E-Commerce Store built as a learning project.
+It replicates the frontend experience of Amazon, including product browsing, search, cart management, login system, and admin features.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔍 Search & Filter – Find products by name, category, and price.
 
-## Expanding the ESLint configuration
+🛍️ Product Catalog – Browse items with images, prices, and details.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+➕ Add to Cart – Add products to cart and manage quantities.
+
+🛒 Cart Page – View selected items, remove items, and checkout.
+
+👤 Authentication – Email & password login with localStorage session storage.
+
+👋 Persistent Login – User stays logged in even after page refresh.
+
+🚪 Logout Option – Clear session and return to guest view.
+
+🛠️ Admin Dashboard – Manage products (add, edit, delete) and check orders.
+
+🎨 Responsive UI – Works on desktop and mobile.
+
+⏳ Custom Loader – Animated orange dots loader while fetching data.
+
+🛠️ Tech Stack
+
+ReactJS (Frontend)
+
+React Router (Navigation)
+
+Context API (State Management)
+
+Bootstrap & Custom CSS (Styling)
+
+LocalStorage (User Persistence)
